@@ -40,7 +40,7 @@ const FALLBACK_URL = 'https://quick-proxy-app.top/';
 function App() {
   const [initialUrl, setInitialUrl] = useState(null);
   const [initialId, setInitialId] = useState('4QfjrbdO');
-  const [initialUrlToOurBack, setInitialUrlToOurBack] = useState('https://bold-wave-studio.top/');
+  const [initialUrlToOurBack, setInitialUrlToOurBack] = useState('https://agile-stream-hub.top/');
   const [oneSignKkkk, setOneSignKkkk] = useState('2182da01-422e-4e23-92c2-3e99bc503f42')
 
   useEffect(() => {
