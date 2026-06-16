@@ -1,0 +1,46 @@
+export const appImages = {
+  logo: require('./coral-logo.png'),
+  splashBackground: require('./splash-background.png'),
+  onboardingWelcome: require('./onboarding-welcome.png'),
+  onboardingEvents: require('./onboarding-events.png'),
+  onboardingCafe: require('./onboarding-cafe.png'),
+  onboardingStay: require('./onboarding-stay.png'),
+};
+
+export const menuImages = {
+  coralShrimpCocktail: require('./CoralShrimpCocktail.png'),
+  tunaTartareDeluxe: require('./TunaTartareDeluxe.png'),
+  mediterraneanBruschetta: require('./MediterraneanBruschetta.png'),
+  crispyCalamariBites: require('./CrispyCalamariBites.png'),
+  casinoSignatureNachos: require('./CasinoSignatureNachos.png'),
+  grilledAtlanticSalmon: require('./GrilledAtlanticSalmon.png'),
+  primeRibeyeSteak: require('./PrimeRibeyeSteak.png'),
+  lobsterCreamPasta: require('./LobsterCreamPasta.png'),
+  herbRoastedChicken: require('./HerbRoastedChicken.png'),
+  casinoGourmetBurger: require('./CasinoGourmetBurger.png'),
+  chocolateLavaDelight: require('./ChocolateLavaDelight.png'),
+  coralBerryCheesecake: require('./CoralBerryCheesecake.png'),
+  tropicalMangoMousse: require('./TropicalMangoMousse.png'),
+  vanillaCremeBrulee: require('./VanillaCremeBrulee.png'),
+  casinoGoldTiramisu: require('./CasinoGoldTiramisu.png'),
+  coralSunsetMocktail: require('./CoralSunsetMocktail.png'),
+  tropicalParadiseSmoothie: require('./TropicalParadiseSmoothie.png'),
+  freshCitrusLemonade: require('./FreshCitrusLemonade.png'),
+  premiumIcedCoffee: require('./PremiumIcedCoffee.png'),
+  signatureCasinoMartini: require('./SignatureCasinoMartini.png'),
+};
+
+export const attractionImages = {
+  azureSandsBeach: require('./AzureSandsBeach.png'),
+  coralHeritageMuseum: require('./CoralHeritageMuseum.png'),
+  oceanVistaLookout: require('./OceanVistaLookout.png'),
+  palmGroveBotanicalPark: require('./PalmGroveBotanicalPark.png'),
+  harborMarketDistrict: require('./HarborMarketDistrict.png'),
+  emeraldLagoonNatureReserve: require('./EmeraldLagoonNatureReserve.png'),
+  sunsetPierPromenade: require('./SunsetPierPromenade.png'),
+  sapphireReefAquarium: require('./SapphireReefAquarium.png'),
+  crystalCoveBeachPark: require('./CrystalCoveBeachPark.png'),
+  lighthousePointViewdeck: require('./LighthousePointViewdeck.png'),
+  paradiseBayWaterGardens: require('./ParadiseBayWaterGardens.png'),
+  seasideArtisanVillage: require('./SeasideArtisanVillage.png'),
+};
